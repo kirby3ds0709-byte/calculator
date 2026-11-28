@@ -1,0 +1,86 @@
+
+/* ページ全体 */
+body {
+  background: #e8edf5;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* 電卓本体 */
+.calculator {
+  background: #172033;
+  padding: 25px;
+  border-radius: 20px;
+  width: 300px;
+  box-shadow: 0 10px 30px #0003;
+}
+
+/* タイトル */
+h1 {
+  color: white;
+  text-align: center;
+}
+
+/* 計算結果の画面 */
+#display {
+  background: #26344a;
+  color: white;
+  font-size: 35px;
+  text-align: right;
+  padding: 20px 10px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+/* ボタンの配置 */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* ボタン共通 */
+button {
+  height: 60px;
+  border: none;
+  border-radius: 10px;
+  font-size: 22px;
+  cursor: pointer;
+  background: #34445f;
+  color: white;
+  transition: 0.2s;
+}
+
+/* ボタンを押したとき */
+button:hover {
+  background: #536783;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* 計算記号 */
+.operator {
+  background: #d68b38;
+}
+
+/* 特殊ボタン */
+.special {
+  background: #536783;
+}
+
+/* イコール */
+.equal {
+  background: #e99a42;
+}
+
+/* 0ボタン */
+.zero {
+  grid-column: span 2;
+}
